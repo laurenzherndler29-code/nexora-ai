@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <title>NEXORA AI</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">N</div>
+        <div><strong>NEXORA</strong><span>PERSONAL AI</span></div>
+      </div>
+      <button class="new-chat" id="newChat">＋ <span>Neuer Chat</span></button>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active"><span class="nav-icon">◈</span> Assistent</button>
+      <button class="nav-item" id="historyNav"><span class="nav-icon">◷</span> Letzte Chats</button>
+      <div class="sidebar-bottom">
+        <div class="profile-avatar">L</div>
+        <div class="profile-copy"><strong>Mein Workspace</strong><span>Lokale Sitzung</span></div>
+        <span class="more">•••</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark small">N</span><strong>NEXORA</strong></div>
+        <div class="topbar-status"><span class="status-dot"></span><span id="statusText">Demo-Modus</span></div>
+        <button class="icon-button" id="clearChat" title="Chat leeren" aria-label="Chat leeren">↺</button>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="orb-wrap"><div class="orb"><div class="orb-core"></div></div></div>
+          <div class="eyebrow">YOUR PERSONAL AI</div>
+          <h1>Was kann ich<br><span>für dich tun?</span></h1>
+          <p>Ich bin NEXORA. Dein intelligenter Assistent für Ideen,<br class="desktop-only"> Fragen und deinen Alltag.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Plane meinen Tag mit drei wichtigen Aufgaben."><span>✦</span><b>Meinen Tag planen</b><small>Struktur in deine Aufgaben bringen</small></button>
+            <button class="suggestion" data-prompt="Erkläre mir künstliche Intelligenz einfach."><span>⌘</span><b>Etwas verstehen</b><small>Komplexes einfach erklärt bekommen</small></button>
+            <button class="suggestion" data-prompt="Hilf mir, eine neue Geschäftsidee zu entwickeln."><span>↗</span><b>Ideen entwickeln</b><small>Gedanken in Pläne verwandeln</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-area">
+        <form class="composer" id="chatForm">
+          <textarea id="messageInput" rows="1" placeholder="Frag NEXORA etwas ..." aria-label="Nachricht an NEXORA"></textarea>
+          <div class="composer-tools">
+            <div class="input-hint"><span class="sparkle">✧</span> NEXORA AI kann Fehler machen. Prüfe wichtige Informationen.</div>
+            <div class="actions">
+              <button type="button" class="mic-button" id="micButton" title="Spracheingabe" aria-label="Spracheingabe">♩</button>
+              <button type="submit" class="send-button" id="sendButton" aria-label="Senden">↑</button>
+            </div>
+          </div>
+        </form>
+        <div class="footer-note">NEXORA AI <span>•</span> Prototype 001</div>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

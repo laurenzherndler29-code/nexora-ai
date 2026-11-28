@@ -1,0 +1,21 @@
+{
+  "name": "nexora-ai-desktop",
+  "version": "0.1.0",
+  "description": "NEXORA AI Windows desktop shell",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.nexora.ai",
+    "productName": "NEXORA AI",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
